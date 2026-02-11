@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortnite Fan Hub</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Trebuchet MS', sans-serif;
+            background-color: #0b0b0b;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: #00eaff;
+            text-shadow: 0 0 10px #00eaff;
+        }
+
+        header {
+            background: url('https://wallpapercave.com/wp/wp4923981.jpg') center/cover no-repeat;
+            padding: 120px 20px;
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            text-shadow: 3px 3px 20px black;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: #111;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid #00eaff;
+        }
+
+        nav a {
+            color: #00eaff;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffdd00;
+            text-shadow: 0 0 10px #ffdd00;
+        }
+
+        .section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+            animation: fadeInUp 1.2s ease-in-out;
+        }
+
+        .card {
+            background-color: #141414;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border: 1px solid #222;
+            box-shadow: 0 0 15px rgba(0, 234, 255, 0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 20px rgba(0, 234, 255, 0.4);
+        }
+
+        .skin-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .skin-grid img {
+            width: 100%;
+            border-radius: 10px;
+            border: 2px solid #00eaff;
+            transition: 0.3s;
+        }
+
+        .skin-grid img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #00eaff;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #00eaff;
+            color: black;
+            border-radius: 8px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ffdd00;
+            box-shadow: 0 0 15px #ffdd00;
+        }
+
+        footer {
+            background-color: #0a0a0a;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            color: #888;
+            border-top: 2px solid #00eaff;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Fortnite Fan Hub</h1>
+    <p>Your #1 place for skins, news, and pro tips</p>
+</header>
+
+<nav>
+    <a href="#news">News</a>
+    <a href="#skins">Skins</a>
+    <a href="#tips">Tips</a>
+    <a href="#about">About</a>
+</nav>
+
+<section id="news" class="section">
+    <h2>🔥 Latest Fortnite News</h2>
+
+    <div class="card">
+        <h3>New Season Launch</h3>
+        <p>Fortnite’s newest season introduces a redesigned map, new mythic weapons, and a battle pass full of exclusive skins.</p>
+        <a class="btn" href="#">Read More</a>
+    </div>
+
+    <div class="card">
+        <h3>Upcoming Live Event</h3>
+        <p>Epic Games is teasing a massive live event that will change the storyline forever. Players are already hunting for clues.</p>
+        <a class="btn" href="#">Event Details</a>
+    </div>
+</section>
+
+<section id="skins" class="section">
+    <h2>🎨 Popular Fortnite Skins</h2>
+
+    <div class="skin-grid">
+        <img src="https://wallpapercave.com/wp/wp4923990.png" alt="Skin 1">
+        <img src="https://wallpapercave.com/wp/wp4923992.png" alt="Skin 2">
+        <img src="https://wallpapercave.com/wp/wp4923993.png" alt="Skin 3">
+        <img src="https://wallpapercave.com/wp/wp4923994.png" alt="Skin 4">
+    </div>
+</section>
+
+<section id="tips" class="section">
+    <h2>⚔️ Pro Tips & Tricks</h2>
+
+    <div class="card">
+        <p>• Land at quieter POIs to gather loot safely.</p>
+        <p>• Build ramps and walls quickly to gain high ground.</p>
+        <p>• Carry at least one healing item at all times.</p>
+        <p>• Practice aim in Creative mode daily.</p>
+        <p>• Rotate early to avoid storm fights.</p>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>🎮 About Fortnite</h2>
+
+    <div class="card">
+        <p>Fortnite is a battle royale game created by Epic Games where 100 players fight to be the last one standing. With constant updates, live events, and new skins, it remains one of the most popular games worldwide.</p>
+    </div>
+</section>
+
+<footer>
+    <p>Fortnite Fan Hub — Not affiliated with Epic Games</p>
+</footer>
+
+</body>
+</html>
